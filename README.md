@@ -503,6 +503,28 @@ Planned improvements include:
 
 ---
 
+## Challenges Faced
+
+During development, one of the biggest challenges was designing a scalable
+WebSocket connection manager capable of handling multiple users connected
+to the same trip simultaneously.
+
+Another challenge was maintaining a clean separation between routers,
+services, and repositories while keeping async database operations easy
+to manage.
+
+## Lessons Learned
+
+This project helped me gain a deeper understanding of:
+
+- FastAPI request lifecycle
+- ASGI middleware execution order
+- JWT authentication flows
+- Async SQLAlchemy patterns
+- WebSocket connection management
+- Repository-Service architecture
+
+  
 ## Author
 
 Built as a learning-focused backend project to explore production-grade FastAPI concepts, middleware design, authentication, and real-time communication patterns.
